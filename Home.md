@@ -11,8 +11,9 @@ Maybe this is a good way to further develop this:
 
 ## Project tasks (uncompleted)
 
+* Jason: copy Gait2d code to this repository so it can be freely changed
 * Model development: Torque-driven gait model with belt speed input.
-  * Implicit dynamics: f(x,xd,u,p,v) = 0, with Jacobians for the first 4 inputs
+  * Implicit dynamics: f(x,xd,u,p,v) = 0.  Jacobians will be generated automatically.
   * Belt speed v goes into the friction force calculation.
   * Write appropriate tests.
 * Generate synthetic data
