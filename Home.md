@@ -1,6 +1,8 @@
 # Project Wiki
 
-This is currently just an outline of tasks.  
+## [Notes](https://github.com/mechmotum/gait-closed-loop-id/wiki/Notes) 
+
+## Tasks
 
 Maybe this is a good way to further develop this:
 
